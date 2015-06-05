@@ -17,7 +17,7 @@ There is a simple variation (the EV3 block is assempled vertically), but I hope 
 * Cannon motor is connected to port C.
 
 ![The Bot](https://raw.githubusercontent.com/lucavix/ler/master/docs/thebot.jpg)
-
+![The Bot2](https://raw.githubusercontent.com/lucavix/ler/master/docs/bot.jpg)
 
 
 
